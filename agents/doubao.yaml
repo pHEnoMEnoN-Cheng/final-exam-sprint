@@ -1,0 +1,7 @@
+interface:
+  display_name: 期末速成
+  short_description: 把课程资料在几天内变成能直接用的备考成品
+  default_prompt: 使用 $final-exam-sprint 帮我完成期末速成
+
+policy:
+  allow_implicit_invocation: true
